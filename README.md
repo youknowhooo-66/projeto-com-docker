@@ -1,9 +1,4 @@
-# Desafio Docker - Lista de Tarefas
-
-Voce recebeu um projeto com **frontend** (Next.js) e **backend** (Node.js + Express) prontos.
-Seu objetivo eh usar Docker para colocar tudo para rodar: backend, frontend e banco de dados PostgreSQL.
-
-O desafio tem **4 etapas**. Tente completar todas em 2 horas!
+# Docker - Lista de Tarefas
 
 ---
 
@@ -35,7 +30,7 @@ Workshop/
 
 ---
 
-## Etapa 1 - Dockerizando o Backend (30 min)
+## Etapa 1 - Dockerizando o Backend
 
 **Objetivo:** Criar um Dockerfile para o backend e rodar com Docker.
 
@@ -64,7 +59,7 @@ docker run -p <porta-host>:<porta-container> <nome-da-imagem>
 
 ---
 
-## Etapa 2 - Subindo o Banco de Dados (30 min)
+## Etapa 2 - Subindo o Banco de Dados
 
 **Objetivo:** Rodar o PostgreSQL em um container e conectar ao backend.
 
@@ -96,7 +91,7 @@ docker run --network <nome-da-rede> --name <nome> ...
 
 ---
 
-## Etapa 3 - Dockerizando o Frontend (20 min)
+## Etapa 3 - Dockerizando o Frontend
 
 **Objetivo:** Criar um Dockerfile para o frontend e rodar com Docker.
 
@@ -116,7 +111,7 @@ docker run --network <nome-da-rede> --name <nome> ...
 
 ---
 
-## Etapa 4 - Docker Compose (40 min)
+## Etapa 4 - Docker Compose 
 
 **Objetivo:** Criar um `docker-compose.yml` que sobe tudo com um unico comando.
 
@@ -161,8 +156,6 @@ docker compose logs -f
 - Se algo nao funciona, veja os logs: `docker logs <nome-do-container>`
 - O `.dockerignore` ja esta configurado para nao copiar `node_modules` para dentro da imagem
 
-## Bonus
 
-Terminou tudo? Tente esse desafio extra:
 
 - Adicione um **healthcheck** no docker-compose para o banco de dados
