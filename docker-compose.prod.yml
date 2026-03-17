@@ -1,0 +1,17 @@
+services:
+  backend:
+    environment:
+      NODE_ENV: production
+    ports:
+      - "8000:8000"
+    restart: unless-stopped
+
+  frontend:
+    environment:
+      NODE_ENV: production
+    ports:
+      - "3000:3000"
+    restart: unless-stopped
+
+  postgres:
+    restart: unless-stopped
